@@ -1,7 +1,8 @@
 import { NavLink, Outlet } from 'react-router-dom';
 
-const NAVIGATION: { to: string; label: string }[] = [
+const NAVIGATION = [
   { to: '/cards', label: 'Fiches' },
+  { to: '/review-session', label: 'Session de revue' },
   { to: '/metrics', label: 'Métriques' },
 ];
 
