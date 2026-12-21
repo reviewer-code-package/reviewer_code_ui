@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.0 — 2026-12-10
+## 1.0.0 — 2026-12-20
 
 Première version du front de la revue de code espacée, conforme au contrat `Swagger.yaml`.
 
